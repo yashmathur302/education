@@ -6,8 +6,6 @@ Whether you are a parent looking for a private tutor for your child or someone i
 
 Let's explore the top 10 qualities that every good home tutor should have.
 
-[recent-posts]
-
 ## 1. Strong Subject Knowledge
 
 One of the most important qualities of a good home tutor is having strong knowledge of the subject they teach. A tutor should have a clear understanding of fundamental concepts, advanced topics, and the practical applications of what they teach.

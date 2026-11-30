@@ -6,8 +6,6 @@ The right choice depends on several factors, including your child's learning sty
 
 In this blog, we will explore the differences between a **home tutor vs coaching institute**, compare their benefits, and help parents understand which option may be more suitable for their child's success.
 
-[recent-posts]
-
 ## 1. Understanding the Difference Between a Home Tutor and a Coaching Institute
 
 Before making a decision, it is important to understand how these two learning options work.

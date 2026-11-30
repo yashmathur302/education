@@ -5,8 +5,7 @@
 | Testimonials
 |--------------------------------------------------------------------------
 |
-| Shown in the homepage slider in this order. Replace the placeholder
-| entries with real parent and student feedback (with their permission).
+| Shown in the homepage slider in this order.
 |
 | photo: optional path inside public/, e.g. 'images/testimonials/name.webp'.
 |        Without a photo the person's initials are shown instead.
@@ -17,34 +16,28 @@ return [
 
     'items' => [
         [
-            'name' => 'Parent Name',
-            'relation' => 'Parent of Student Name, Class 10',
+            'name' => 'Priya Sharma',
+            'relation' => 'Parent',
             'photo' => null,
-            'quote' => 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+            'quote' => "I would like to thank GyanDoorstep for helping us find an excellent home tutor for my son, who is studying in Class 12. The tutor explains every concept with great clarity and patience. I've noticed a remarkable improvement in my son's understanding, confidence, and academic performance. Truly happy with the experience!",
         ],
         [
-            'name' => 'Parent Name',
-            'relation' => 'Parent of Student Name, Class 8',
+            'name' => 'Amit Verma',
+            'relation' => 'Parent',
             'photo' => null,
-            'quote' => 'Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
+            'quote' => 'GyanDoorstep provides highly knowledgeable and experienced tutors. The entire process was smooth and professional. The tutor is punctual, dedicated, and has an excellent way of explaining difficult topics. Highly satisfied with their service!',
         ],
         [
-            'name' => 'Student Name',
-            'relation' => 'B.Tech 1st Year',
+            'name' => 'Neha Kapoor',
+            'relation' => 'Parent',
             'photo' => null,
-            'quote' => 'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.',
+            'quote' => "We had a wonderful experience with GyanDoorstep's home tuition service. The teacher is knowledgeable, patient, and adapts the teaching approach according to the student's learning needs. Individual attention and flexible scheduling have made learning much more effective and enjoyable. I would definitely recommend GyanDoorstep to parents looking for quality home tuition.",
         ],
         [
-            'name' => 'Parent Name',
-            'relation' => 'Parent of Student Name, Class 12',
+            'name' => 'Rajesh Mehta',
+            'relation' => 'Parent',
             'photo' => null,
-            'quote' => 'Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est qui dolorem ipsum quia dolor sit amet.',
-        ],
-        [
-            'name' => 'Parent Name',
-            'relation' => 'Parent of Student Name, Class 5',
-            'photo' => null,
-            'quote' => 'Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur.',
+            'quote' => 'Finding the right home tutor for my child was never this easy! GyanDoorstep made the entire process convenient and hassle-free. The tutor is experienced, professional, and very patient with students. Apart from improving academic performance, the teaching approach has also helped my child build confidence. I would happily recommend GyanDoorstep to other parents.',
         ],
     ],
 

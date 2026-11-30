@@ -3,7 +3,7 @@ const ENABLED_QUERY = '(hover: hover) and (pointer: fine) and (prefers-reduced-m
 const MAX_TILT_DEG = 5;
 
 /**
- * Tilts [data-tilt] cards gently towards the pointer while it is over them.
+ * Tilts the background shape of [data-tilt] cards gently towards the pointer.
  * The lift and shadow come from CSS (:hover); this only sets the two angles.
  */
 export function initCardTilt() {

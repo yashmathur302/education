@@ -23,6 +23,7 @@
 <article data-tilt {{ $attributes->class('group relative isolate flex flex-col items-center px-6 pt-9 pb-12 text-center sm:px-10 sm:pt-10') }}>
     {{-- Card outline: stretches with the card, so the edges keep their gentle bulges at any width. --}}
     <svg
+        data-tilt-layer
         class="absolute inset-0 -z-10 size-full {{ $colors['card'] }}"
         viewBox="0 0 100 100"
         preserveAspectRatio="none"

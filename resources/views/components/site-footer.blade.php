@@ -15,13 +15,14 @@
     <x-illustrations.round-tree data-animate="rotate-in-right" data-animate-delay="300" class="absolute top-[50px] left-[82%] w-[36px] text-ink lg:top-[85px] lg:left-[80%] lg:w-[58px]" />
 
     <div class="bg-sand lg:bg-transparent">
-        <div class="mx-auto grid max-w-[1440px] grid-cols-2 gap-x-6 gap-y-8 px-4 pt-4 pb-10 sm:px-6 lg:grid-cols-5 lg:items-center lg:gap-y-0 lg:pr-28 lg:pl-12 lg:py-0">
+        {{-- Wide screens: one row whose columns fit their content, so the logo keeps its shape and the address stays on two lines. --}}
+        <div class="mx-auto grid max-w-[1440px] grid-cols-2 gap-x-6 gap-y-8 px-4 pt-4 pb-10 sm:px-6 lg:grid-cols-[repeat(5,auto)] lg:items-center lg:justify-between lg:gap-y-0 lg:pr-28 lg:pl-8 lg:py-0 xl:pl-12">
             <a
                 href="{{ route('home') }}"
                 class="col-span-2 justify-self-start lg:order-3 lg:col-span-1 lg:justify-self-center"
                 aria-label="{{ config('site.name') }} home"
             >
-                <x-logo class="h-24 lg:h-28" loading="lazy" />
+                <x-logo class="h-24 lg:h-20 xl:h-28" loading="lazy" />
             </a>
 
             @foreach ($footer['link_columns'] as $column)
@@ -37,7 +38,7 @@
                     <x-icons.map-pin class="mt-0.5 size-5 shrink-0 text-brand" />
                     <span>
                         @foreach ($address['lines'] as $line)
-                            <span class="block">{{ $line }}</span>
+                            <span class="block lg:whitespace-nowrap">{{ $line }}</span>
                         @endforeach
                     </span>
                 </p>

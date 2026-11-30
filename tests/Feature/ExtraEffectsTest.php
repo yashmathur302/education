@@ -27,6 +27,14 @@ class ExtraEffectsTest extends TestCase
         $cardCount = count(config('tutoring.services')) + min(3, count(config('blog.posts')));
 
         $this->assertSame($cardCount, substr_count($html, '<article data-tilt'));
+
+        // Only the background shape or picture tilts, so card text stays sharp.
+        $this->assertSame($cardCount, substr_count($html, 'data-tilt-layer'));
+    }
+
+    public function test_whatsapp_button_has_the_attention_animation(): void
+    {
+        $this->get(route('home'))->assertSee('whatsapp-attention', false);
     }
 
     public function test_blog_post_has_a_sticky_reading_progress_bar(): void

@@ -74,16 +74,14 @@
 
     /*
      * Blog article body (HTML generated from the post's Markdown file):
-     * drop cap on the first paragraph, sand quote boxes and a floating
-     * Recent Posts box.
+     * drop cap on the first paragraph, sand quote boxes and tables.
      */
     .article-content {
         @apply text-base leading-relaxed text-ink/85 sm:text-lg;
 
         & > p + p,
         & > ul + p,
-        & > blockquote + p,
-        & > aside + p {
+        & > blockquote + p {
             @apply mt-5;
         }
 
@@ -136,22 +134,6 @@
                 @apply absolute top-4 left-8 font-display text-6xl leading-none text-ink not-italic sm:left-12;
                 content: '\201C';
             }
-        }
-    }
-
-    .recent-posts-box {
-        @apply my-8 border border-slate-300 px-7 py-8 sm:float-left sm:mt-2 sm:mr-8 sm:mb-6 sm:w-[48%];
-
-        & h2 {
-            @apply inline-block border-b-[3px] border-lagoon pb-2 text-xl font-bold text-ink;
-        }
-
-        & ul {
-            @apply mt-5 list-disc space-y-1 pl-6 text-base leading-relaxed sm:text-lg marker:text-ink;
-        }
-
-        & a {
-            @apply font-normal text-ink hover:text-brand hover:no-underline;
         }
     }
 
@@ -556,16 +538,29 @@
 }
 
 /* Effect: card lift and tilt (data-tilt, see resources/js/modules/card-tilt.js).
- * Mouse and trackpad only; touch screens and reduced-motion users keep cards still. */
+ * Mouse and trackpad only; touch screens and reduced-motion users keep cards still.
+ *
+ * The whole card only lifts straight up by whole pixels, which keeps its text
+ * sharp. The 3D tilt and the shadow go on the card's background shape or
+ * picture (data-tilt-layer) alone: tilting or filtering text makes the
+ * browser draw it as a stretched image, which looks blurred. */
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
     [data-tilt] {
+        transition: translate 0.35s cubic-bezier(0.2, 0.7, 0.2, 1);
+    }
+
+    [data-tilt]:hover {
+        translate: 0 -6px;
+    }
+
+    [data-tilt-layer] {
         transition:
             transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1),
             filter 0.35s ease;
     }
 
-    [data-tilt]:hover {
-        transform: perspective(900px) translateY(-6px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
+    [data-tilt]:hover [data-tilt-layer] {
+        transform: perspective(900px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
         filter: drop-shadow(0 18px 24px rgb(18 52 60 / 0.14));
     }
 }
@@ -622,33 +617,73 @@
     }
 }
 
-/* Effect: WhatsApp wobble. The floating button gives a short shake every
- * few seconds to catch the eye, then rests (see whatsapp-button.blade.php). */
+/* Effect: WhatsApp attention. Every 3 seconds the floating button grows,
+ * shakes like a ringing phone and sends out a green ripple, then rests.
+ * It pauses while hovered (see whatsapp-button.blade.php). */
+@media (prefers-reduced-motion: no-preference) {
+    .whatsapp-attention {
+        animation:
+            whatsapp-wobble 3s ease-in-out infinite,
+            whatsapp-ripple 3s ease-out infinite;
+    }
+
+    .whatsapp-attention:hover {
+        animation-play-state: paused;
+    }
+}
+
 @keyframes whatsapp-wobble {
     0%,
-    24%,
+    40%,
     100% {
+        scale: 1;
         rotate: 0deg;
     }
 
-    4% {
-        rotate: -14deg;
-    }
-
-    8% {
-        rotate: 12deg;
+    6% {
+        scale: 1.2;
+        rotate: -18deg;
     }
 
     12% {
-        rotate: -9deg;
+        scale: 1.2;
+        rotate: 16deg;
     }
 
-    16% {
-        rotate: 6deg;
+    18% {
+        scale: 1.2;
+        rotate: -14deg;
     }
 
-    20% {
-        rotate: -3deg;
+    24% {
+        scale: 1.15;
+        rotate: 10deg;
+    }
+
+    30% {
+        scale: 1.1;
+        rotate: -6deg;
+    }
+
+    35% {
+        scale: 1.05;
+        rotate: 3deg;
+    }
+}
+
+/* The shadow-lg shadow stays underneath while the ring spreads and fades. */
+@keyframes whatsapp-ripple {
+    0% {
+        box-shadow:
+            0 10px 15px -3px rgb(0 0 0 / 0.1),
+            0 0 0 0 rgb(37 211 102 / 0.65);
+    }
+
+    45%,
+    100% {
+        box-shadow:
+            0 10px 15px -3px rgb(0 0 0 / 0.1),
+            0 0 0 20px rgb(37 211 102 / 0);
     }
 }
 

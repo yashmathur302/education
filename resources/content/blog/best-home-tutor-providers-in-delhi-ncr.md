@@ -4,8 +4,6 @@ Parents often spend considerable time searching for a suitable tutor who underst
 
 Gyandoorstep aims to make the process of finding a suitable home tutor easier for parents by helping them explore tutoring options based on their requirements. With the right guidance, students can develop better learning habits, improve their understanding of subjects and become more confident in their studies.
 
-[recent-posts]
-
 ## Why Choosing the Right Home Tutor Matters
 
 A good tutor does more than explain textbook concepts. They understand how a student learns, identify areas of difficulty and adjust their teaching approach accordingly.

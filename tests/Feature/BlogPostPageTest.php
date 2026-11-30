@@ -68,12 +68,12 @@ class BlogPostPageTest extends TestCase
             ->assertSee('rel="next"', false);
     }
 
-    public function test_recent_posts_box_and_suggestions_leave_out_the_current_post(): void
+    public function test_article_has_no_recent_posts_box_and_suggestions_leave_out_the_current_post(): void
     {
         [$first, $second, $third] = config('blog.posts');
 
         $this->get(route('blog.show', $first['slug']))
-            ->assertSee('Recent Posts')
+            ->assertDontSee('Recent Posts')
             ->assertSee('aria-label="More blog posts"', false)
             ->assertDontSee('More Blogs</h2>', false)
             ->assertSee($second['title'])

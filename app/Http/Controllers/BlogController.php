@@ -10,8 +10,6 @@ class BlogController extends Controller
 {
     private const POSTS_PER_PAGE = 9;
 
-    private const RECENT_POSTS_IN_ARTICLE = 5;
-
     private const SUGGESTED_POSTS = 3;
 
     public function __construct(private readonly BlogPostRepository $posts)
@@ -33,7 +31,7 @@ class BlogController extends Controller
 
         return view('pages.blog-post', [
             'post' => $post,
-            'bodyHtml' => $renderer->toHtml($post, $this->posts->relatedTo($slug, self::RECENT_POSTS_IN_ARTICLE)),
+            'bodyHtml' => $renderer->toHtml($slug),
             'readingMinutes' => $renderer->readingMinutes($slug),
             'neighbours' => $this->posts->neighbours($slug),
             'suggestedPosts' => $this->posts->relatedTo($slug, self::SUGGESTED_POSTS),

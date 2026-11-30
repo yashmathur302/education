@@ -11,7 +11,6 @@
 |   1. Add an entry below with a unique slug (used in the URL /blog/{slug}).
 |   2. Put its image in public/images/blog.
 |   3. Write the article in resources/content/blog/{slug}.md (Markdown).
-|      A line containing only [recent-posts] shows the Recent Posts box there.
 |
 | title       Heading on the card and the post page.
 | category    Small tag on the card and above the post title.
