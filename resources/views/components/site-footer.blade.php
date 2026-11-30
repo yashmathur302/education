@@ -40,7 +40,7 @@
             </div>
 
             {{--
-                Contact details with the button and Instagram underneath, pushed to the right edge.
+                Find Tutor button and Instagram on top, contact details underneath, pushed to the right edge.
                 Stacked rather than side by side so they fit beside the centred logo on laptop screens;
                 the right padding keeps them clear of the floating WhatsApp and back-to-top buttons.
             --}}
@@ -68,7 +68,7 @@
                     </p>
                 </address>
 
-                <div class="col-span-2 flex flex-col items-start gap-8 lg:flex-row lg:items-center lg:gap-7">
+                <div class="col-span-2 flex flex-col items-start gap-8 lg:order-first lg:flex-row lg:items-center lg:gap-7">
                     <x-button :href="route($cta['route'])" size="lg">{{ $cta['label'] }}</x-button>
 
                     <ul class="flex items-center gap-7">
