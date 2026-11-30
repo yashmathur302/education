@@ -50,4 +50,12 @@ class HomeTestimonialsTest extends TestCase
 
         $this->get(route('home'))->assertSee('AV');
     }
+
+    public function test_testimonials_side_heading_has_no_placeholder_text(): void
+    {
+        $this->get(route('home'))
+            ->assertSee('What Our Clients Say')
+            ->assertDontSee('Lorem Ipsum Dolor')
+            ->assertDontSee('sed do eiusmod tempor incididunt.');
+    }
 }

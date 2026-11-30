@@ -50,7 +50,7 @@ class SeoMeta extends Component
             return $this->siteName;
         }
 
-        // Some titles already name the brand (e.g. "... | Gyandoorstep"); don't add it twice.
+        // Some titles already name the brand (e.g. "... | GyanDoorStep"); don't add it twice.
         if (stripos($pageTitle, $this->siteName) !== false) {
             return $pageTitle;
         }

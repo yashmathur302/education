@@ -2,7 +2,7 @@ Finding the right tutor for your child is an important decision. Every child has
 
 Parents often spend considerable time searching for a suitable tutor who understands their child's academic requirements and teaching preferences. This is where choosing from the **best home tutor providers in Delhi NCR** can make the search more convenient.
 
-Gyandoorstep aims to make the process of finding a suitable home tutor easier for parents by helping them explore tutoring options based on their requirements. With the right guidance, students can develop better learning habits, improve their understanding of subjects and become more confident in their studies.
+GyanDoorStep aims to make the process of finding a suitable home tutor easier for parents by helping them explore tutoring options based on their requirements. With the right guidance, students can develop better learning habits, improve their understanding of subjects and become more confident in their studies.
 
 ## Why Choosing the Right Home Tutor Matters
 
@@ -63,21 +63,21 @@ Finding a suitable tutor is not always straightforward. Parents may come across 
 
 These challenges highlight the importance of having a convenient way to explore suitable tutoring options.
 
-## Why Gyandoorstep Is a Smart Choice
+## Why GyanDoorStep Is a Smart Choice
 
-Gyandoorstep is focused on making the home tutoring search easier for parents and students. Instead of treating every student's requirements as the same, the platform aims to help parents explore tutoring options according to their individual needs.
+GyanDoorStep is focused on making the home tutoring search easier for parents and students. Instead of treating every student's requirements as the same, the platform aims to help parents explore tutoring options according to their individual needs.
 
 Whether a student needs academic support, subject-specific guidance or help maintaining a consistent study routine, finding an appropriate tutor is an important first step.
 
-Gyandoorstep puts the focus on connecting parents with home tutoring options that align with their requirements. This can help reduce the effort involved in independently searching for tutors and allow parents to make a more informed decision.
+GyanDoorStep puts the focus on connecting parents with home tutoring options that align with their requirements. This can help reduce the effort involved in independently searching for tutors and allow parents to make a more informed decision.
 
 The goal is simple: make it easier for families to begin their search for the right learning support.
 
-## How Gyandoorstep Makes Finding a Home Tutor Easier
+## How GyanDoorStep Makes Finding a Home Tutor Easier
 
 The process of finding a tutor should not become another stressful task for parents. A straightforward search experience can make it easier to communicate academic requirements and explore available options.
 
-When looking for a tutor through Gyandoorstep, parents can focus on the requirements that matter most, such as:
+When looking for a tutor through GyanDoorStep, parents can focus on the requirements that matter most, such as:
 
 - The student's current class or academic level.
 - Subjects that require additional support.
@@ -143,9 +143,9 @@ Parents should consider the tutor's qualifications, relevant teaching experience
 
 A suitable tutor can help students understand difficult concepts, practise regularly and identify areas that need improvement. Academic progress also depends on the student's consistency, effort and learning needs.
 
-### 5. Why should parents consider Gyandoorstep?
+### 5. Why should parents consider GyanDoorStep?
 
-Gyandoorstep aims to simplify the process of exploring home tutoring options. It gives parents a starting point for finding tutoring support based on their child's academic requirements.
+GyanDoorStep aims to simplify the process of exploring home tutoring options. It gives parents a starting point for finding tutoring support based on their child's academic requirements.
 
 ## Conclusion
 
@@ -153,4 +153,4 @@ Choosing the right tutor can make a meaningful difference in a child's learning 
 
 Parents should focus on finding a tutor who matches their child's academic requirements rather than choosing someone based only on availability.
 
-Gyandoorstep aims to make this search more convenient by helping parents explore suitable home tutoring options. With the right learning support, students can work towards stronger subject understanding, better study habits and greater academic confidence.
+GyanDoorStep aims to make this search more convenient by helping parents explore suitable home tutoring options. With the right learning support, students can work towards stronger subject understanding, better study habits and greater academic confidence.

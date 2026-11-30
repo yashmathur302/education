@@ -14,7 +14,7 @@
         <header data-animate="fade-in" class="mx-auto max-w-[1048px] px-4 pt-12 sm:px-6 lg:pt-16">
             <div class="flex items-center justify-between gap-4">
                 <p class="text-sm font-semibold text-brand">{{ $post['category'] }}</p>
-                <x-share-links :url="$postUrl" :title="$post['title']" />
+                <x-share-links :url="$postUrl" :title="$post['title']" :image="asset($post['image'])" />
             </div>
 
             <h1 class="mt-4 text-3xl leading-tight font-bold text-ink sm:text-4xl lg:text-5xl">{{ $post['title'] }}</h1>

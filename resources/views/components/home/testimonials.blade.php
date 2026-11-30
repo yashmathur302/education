@@ -25,14 +25,10 @@
                         <path d="M3 44h42" />
                     </svg>
 
-                    <h3 class="font-display text-3xl leading-tight font-extrabold text-ink sm:text-4xl">
-                        Lorem Ipsum Dolor
+                    <h3 class="font-display text-3xl leading-tight font-extrabold text-balance text-ink sm:text-4xl">
+                        What Our Clients Say
                     </h3>
                 </div>
-
-                <p class="mt-4 max-w-md text-base leading-relaxed text-ink/80 sm:text-lg">
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.
-                </p>
             </div>
 
             <div data-testimonial-slider data-animate="slide-from-right" data-animate-delay="300">

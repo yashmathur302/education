@@ -40,7 +40,7 @@
     "src": "node_modules/@fontsource/sniglet/files/sniglet-latin-800-normal.woff2"
   },
   "resources/css/app.css": {
-    "file": "assets/app-PKSiS4Dj.css",
+    "file": "assets/app-CTFz-nLZ.css",
     "src": "resources/css/app.css",
     "isEntry": true,
     "name": "app",
@@ -49,7 +49,7 @@
     ]
   },
   "resources/js/app.js": {
-    "file": "assets/app-BauRmsbM.js",
+    "file": "assets/app-B75dh4Le.js",
     "name": "app",
     "src": "resources/js/app.js",
     "isEntry": true

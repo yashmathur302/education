@@ -81,6 +81,26 @@ class BlogPostPageTest extends TestCase
             ->assertDontSee('[recent-posts]');
     }
 
+    public function test_post_can_be_shared_on_five_networks(): void
+    {
+        $post = config('blog.posts')[0];
+        $encodedUrl = rawurlencode(route('blog.show', $post['slug']));
+
+        $this->get(route('blog.show', $post['slug']))
+            ->assertSeeInOrder([
+                'aria-label="Share on Facebook"',
+                'aria-label="Share on X (Twitter)"',
+                'aria-label="Share on Instagram"',
+                'aria-label="Share on WhatsApp"',
+                'aria-label="Share on Pinterest"',
+            ], false)
+            ->assertSee('facebook.com/sharer/sharer.php?u=' . $encodedUrl, false)
+            ->assertSee('https://wa.me/?text=', false)
+            ->assertSee('pinterest.com/pin/create/button/?url=' . $encodedUrl, false)
+            ->assertSee('data-share-instagram', false)
+            ->assertDontSee('Share by email');
+    }
+
     public function test_article_has_no_video_or_comments(): void
     {
         $this->get(route('blog.show', config('blog.posts')[0]['slug']))
