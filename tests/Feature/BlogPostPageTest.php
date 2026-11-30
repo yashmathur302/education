@@ -81,6 +81,23 @@ class BlogPostPageTest extends TestCase
             ->assertDontSee('[recent-posts]');
     }
 
+    public function test_each_post_uses_its_own_photo_on_the_card_and_post_page(): void
+    {
+        foreach (config('blog.posts') as $post) {
+            $this->assertFileExists(public_path($post['image']));
+
+            $webp = asset(preg_replace('/\.jpg$/', '.webp', $post['image']));
+
+            $this->get(route('blog.show', $post['slug']))
+                ->assertSee('<source srcset="' . $webp . '" type="image/webp">', false)
+                ->assertSee('src="' . asset($post['image']) . '"', false)
+                ->assertSee('alt="' . e($post['image_alt']) . '"', false)
+                ->assertSee('<meta property="og:image" content="' . asset($post['image']) . '">', false);
+
+            $this->get(route('blog'))->assertSee($webp, false);
+        }
+    }
+
     public function test_post_can_be_shared_on_five_networks(): void
     {
         $post = config('blog.posts')[0];

@@ -18,15 +18,14 @@
 <article data-tilt {{ $attributes->class('group') }}>
     <a href="{{ route('blog.show', $post['slug']) }}" class="block">
         <div data-tilt-layer class="relative overflow-hidden rounded-t-2xl">
-            <img
-                src="{{ asset($post['image']) }}"
-                alt=""
+            <x-picture
+                :src="$post['image']"
                 width="800"
                 height="450"
                 loading="lazy"
                 decoding="async"
                 class="aspect-[16/9] w-full object-cover transition-transform duration-500 group-hover:scale-105"
-            >
+            />
 
             <span class="absolute top-4 left-4 rounded-full bg-ink px-3.5 py-1.5 text-xs font-bold tracking-wide text-white uppercase">
                 {{ $post['category'] }}

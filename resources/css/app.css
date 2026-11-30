@@ -26,21 +26,12 @@
 /*
  * Paragraphs are justified so both edges line up. Centred paragraphs keep
  * their text-center utility (utilities override this base layer).
- *
- * Words are never split on tablets and computers. On phones, where a line
- * holds only a few words, very long words (12+ letters, at least 6 kept on
- * each side) may be split now and then so lines don't get wide gaps.
+ * Words are never split across lines: the browser only widens the spaces.
  */
 @layer base {
     p {
         text-align: justify;
-    }
-
-    @media (width < 40rem) {
-        p {
-            hyphens: auto;
-            hyphenate-limit-chars: 12 6 6;
-        }
+        hyphens: manual;
     }
 
     /* Inside centred blocks (such as service cards) the short last line stays centred. */

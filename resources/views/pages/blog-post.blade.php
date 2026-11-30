@@ -37,15 +37,15 @@
         </div>
 
         <div data-animate="fade-up" data-animate-delay="200" class="mx-auto mt-10 max-w-[1200px] px-4 sm:px-6">
-            <img
-                src="{{ asset($post['image']) }}"
-                alt=""
+            <x-picture
+                :src="$post['image']"
+                :alt="$post['image_alt'] ?? ''"
                 width="1200"
                 height="675"
                 fetchpriority="high"
                 decoding="async"
                 class="aspect-video w-full rounded-[48px_32px_56px_40px/40px_56px_32px_48px] object-cover"
-            >
+            />
         </div>
 
         <div class="article-content mx-auto mt-12 max-w-[1048px] px-4 sm:px-6">

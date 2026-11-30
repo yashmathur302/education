@@ -63,7 +63,7 @@ class BlogPageTest extends TestCase
             'slug' => "post-{$number}",
             'title' => "Post {$number}",
             'category' => 'Tips',
-            'image' => 'images/blog/study-habits.svg',
+            'image' => 'images/blog/top-10-qualities-of-a-good-home-tutor.jpg',
             'published_at' => now()->subDays(100 - $number)->toDateString(),
         ], range(1, $count));
     }
