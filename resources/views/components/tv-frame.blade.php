@@ -1,5 +1,6 @@
 {{--
-    Image inside a television-shaped frame with antennas and legs.
+    Image inside a television-shaped frame with antennas and legs. src is a
+    path inside public/ (a .webp copy next to it is used when present).
     Pass video-url to turn the play icon into a link to the video.
 --}}
 @props([
@@ -29,15 +30,15 @@
 
     <div class="rounded-[1.75rem] bg-ink p-3 sm:rounded-[2.25rem] sm:p-5">
         <div class="relative overflow-hidden rounded-2xl sm:rounded-[1.25rem]">
-            <img
-                src="{{ $src }}"
-                alt="{{ $alt }}"
-                width="{{ $width }}"
-                height="{{ $height }}"
+            <x-picture
+                :src="$src"
+                :alt="$alt"
+                :width="$width"
+                :height="$height"
                 loading="lazy"
                 decoding="async"
                 class="aspect-video w-full object-cover"
-            >
+            />
 
             @php
                 $playClasses = 'absolute top-1/2 left-1/2 flex size-16 -translate-x-1/2 -translate-y-1/2 items-center '

@@ -4,10 +4,12 @@
     load that smaller file instead. Other attributes go on the <img>.
 
     Usage: <x-picture src="images/blog/post.jpg" alt="" width="1200" height="654" class="..." />
+    picture-class: classes for the <picture> wrapper itself (e.g. its order in a grid).
 --}}
 @props([
     'src',
     'alt' => '',
+    'pictureClass' => null,
 ])
 
 @php
@@ -15,7 +17,7 @@
     $hasWebp = $webpPath !== $src && file_exists(public_path($webpPath));
 @endphp
 
-<picture>
+<picture{!! $pictureClass ? ' class="' . e($pictureClass) . '"' : '' !!}>
     @if ($hasWebp)
         <source srcset="{{ asset($webpPath) }}" type="image/webp">
     @endif

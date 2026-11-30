@@ -8,8 +8,8 @@
 | "home" is the About section on the homepage; "page" is the same section on
 | the About Us page, which tells the longer story. Mission and vision blocks
 | appear on the About Us page. Mission/vision images live in
-| public/images/about; replace the placeholder SVGs with real photos
-| (WebP, about 1260x670).
+| public/images/about (JPG about 1260px wide, plus a .webp copy with the
+| same name, which browsers load when they can).
 |
 */
 
@@ -37,15 +37,15 @@ return [
         [
             'slug' => 'our-mission',
             'title' => 'Our Mission',
-            'image' => 'images/about/mission.svg',
-            'image_alt' => 'Student working with a tutor',
+            'image' => 'images/about/mission.jpg',
+            'image_alt' => 'Illustration of children learning online and at home with their tutors',
             'description' => 'At GyanDoorStep, our mission is to make quality education accessible, personalized, and convenient for every student. We strive to connect students with skilled, verified, and passionate educators who understand their individual learning needs. Through dedicated guidance and a student-focused approach, we aim to build confidence, strengthen academic foundations, and help every child achieve their full potential.',
         ],
         [
             'slug' => 'our-vision',
             'title' => 'Our Vision',
-            'image' => 'images/about/vision.svg',
-            'image_alt' => 'Group of happy students',
+            'image' => 'images/about/vision.jpg',
+            'image_alt' => 'Illustration of GyanDoorStep connecting students with tutors online, at home and outdoors',
             'description' => 'Our vision is to become a trusted name in personalized education by transforming the way students learn. We aspire to create a future where every child has access to the right tutor, quality guidance, and equal opportunities to succeed, whether through online learning or personalized home tuition. We aim to make learning more accessible, effective, and inspiring for every family.',
         ],
     ],

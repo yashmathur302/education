@@ -26,11 +26,11 @@ class ServicesPageTest extends TestCase
         [$first, $second] = config('tutoring.services');
 
         $this->assertMatchesRegularExpression(
-            '/id="' . $second['slug'] . '".*?<img[^>]*lg:order-last/s',
+            '/id="' . $second['slug'] . '"[^>]*>\s*<picture class="lg:order-last">/s',
             $html,
         );
-        $this->assertDoesNotMatchRegularExpression(
-            '/id="' . $first['slug'] . '"[^>]*>\s*<img[^>]*lg:order-last/s',
+        $this->assertMatchesRegularExpression(
+            '/id="' . $first['slug'] . '"[^>]*>\s*<picture>/s',
             $html,
         );
     }

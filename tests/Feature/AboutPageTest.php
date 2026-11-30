@@ -48,7 +48,21 @@ class AboutPageTest extends TestCase
     {
         $html = $this->get(route('about'))->getContent();
 
-        $this->assertMatchesRegularExpression('/id="our-mission".*?<img[^>]*lg:order-last/s', $html);
-        $this->assertDoesNotMatchRegularExpression('/id="our-vision"[^>]*>\s*<img[^>]*lg:order-last/s', $html);
+        $this->assertMatchesRegularExpression('/id="our-mission"[^>]*>\s*<picture class="lg:order-last">/s', $html);
+        $this->assertMatchesRegularExpression('/id="our-vision"[^>]*>\s*<picture\s*>/s', $html);
+    }
+
+    public function test_about_mission_and_vision_use_the_real_photos(): void
+    {
+        $about = $this->get(route('about'))->getContent();
+        $home = $this->get(route('home'))->getContent();
+
+        foreach (['images/home/about', 'images/about/mission', 'images/about/vision'] as $image) {
+            $this->assertFileExists(public_path($image . '.jpg'));
+            $this->assertStringContainsString('<source srcset="' . asset($image . '.webp') . '" type="image/webp">', $about);
+        }
+
+        $this->assertStringContainsString(asset('images/home/about.webp'), $home);
+        $this->assertStringNotContainsString('.svg"', \Illuminate\Support\Str::betweenFirst($about, '<main', '</main>'));
     }
 }

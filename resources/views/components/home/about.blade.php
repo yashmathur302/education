@@ -14,10 +14,10 @@
 
 <section class="py-16 sm:py-20 lg:py-24" aria-labelledby="about-heading">
     <div class="mx-auto grid max-w-[1440px] items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-6">
-        {{-- Replace public/images/home/about.svg with the final photo (WebP, 1280x720). --}}
         <x-tv-frame
-            :src="asset('images/home/about.svg')"
-            alt="Student learning with a tutor"
+            src="images/home/about.jpg"
+            alt="A tutor helping a smiling student with her studies at a desk"
+            :height="698"
             class="mx-auto w-full max-w-[640px]"
             data-animate="slide-from-left"
             data-parallax="0.08"
