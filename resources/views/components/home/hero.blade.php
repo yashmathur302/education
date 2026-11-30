@@ -25,10 +25,9 @@
 
             <div data-animate="zoom-in" data-animate-delay="700" class="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6">
                 <x-button :href="route('find-tutor')" size="lg">Find Tutor</x-button>
-                <x-phone-link />
             </div>
         </div>
     </div>
 
-    <div class="scalloped-edge scalloped-edge--rise pointer-events-none absolute inset-x-0 bottom-0" aria-hidden="true"></div>
+    <div class="scalloped-edge pointer-events-none absolute inset-x-0 bottom-0 -scale-y-100" aria-hidden="true"></div>
 </section>

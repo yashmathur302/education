@@ -24,8 +24,8 @@ return [
     ],
 
     'page' => [
-        'eyebrow' => 'About GyanDoorStep',
-        'heading' => 'Making Quality Education Accessible, Personalised and Convenient',
+        'eyebrow' => null,
+        'heading' => 'About GyanDoorStep',
         'paragraphs' => [
             "At GyanDoorStep, we believe that every child has unique abilities, learning needs, and the potential to achieve great things. The right guidance, individual attention, and a supportive learning environment can make a significant difference in a student's academic journey.",
             'With this belief at our core, GyanDoorStep was established to make quality education more accessible and convenient for students and parents. We bring learning closer to home by connecting students with verified, qualified, and experienced tutors who are dedicated to helping them succeed.',

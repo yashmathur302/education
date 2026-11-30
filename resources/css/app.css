@@ -23,6 +23,23 @@
     --color-lagoon: #1b6f7f;
 }
 
+/*
+ * Paragraphs are justified so both edges line up. Centred paragraphs keep
+ * their text-center utility (utilities override this base layer), and
+ * hyphenation avoids wide gaps between words on narrow phones.
+ */
+@layer base {
+    p {
+        text-align: justify;
+        hyphens: auto;
+    }
+
+    /* Inside centred blocks (such as service cards) the short last line stays centred. */
+    .text-center p {
+        text-align-last: center;
+    }
+}
+
 @layer components {
     /* Shared look for text inputs, selects and textareas in every form. */
     .form-control {
@@ -195,31 +212,10 @@
         background-repeat: repeat-x;
     }
 
-    /*
-     * Rising variant for the bottom of a section: white arcs whose ends
-     * meet on the baseline, so the gaps between them form sharp valleys.
-     * The radius is chosen so each arc spans exactly one tile.
-     */
-    .scalloped-edge--rise {
-        --scallop-width: 58px;
-        --scallop-radius: 41px;
-
-        background-image: radial-gradient(
-            circle var(--scallop-radius) at 50% var(--scallop-radius),
-            #fff 99%,
-            transparent 100%
-        );
-    }
-
     @media (width >= 64rem) {
         .scalloped-edge {
             --scallop-width: 124px;
             --scallop-depth: 22px;
-        }
-
-        .scalloped-edge--rise {
-            --scallop-width: 115px;
-            --scallop-radius: 86px;
         }
     }
 }
@@ -623,6 +619,36 @@
 @keyframes wave-drift {
     to {
         transform: translateX(calc(-1 * var(--scallop-width)));
+    }
+}
+
+/* Effect: WhatsApp wobble. The floating button gives a short shake every
+ * few seconds to catch the eye, then rests (see whatsapp-button.blade.php). */
+@keyframes whatsapp-wobble {
+    0%,
+    24%,
+    100% {
+        rotate: 0deg;
+    }
+
+    4% {
+        rotate: -14deg;
+    }
+
+    8% {
+        rotate: 12deg;
+    }
+
+    12% {
+        rotate: -9deg;
+    }
+
+    16% {
+        rotate: 6deg;
+    }
+
+    20% {
+        rotate: -3deg;
     }
 }
 

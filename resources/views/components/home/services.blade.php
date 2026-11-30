@@ -15,7 +15,7 @@
                     :description="$service['description']"
                     :image="asset($service['image'])"
                     :image-alt="$service['image_alt']"
-                    :href="route('find-tutor')"
+                    :href="route('services')"
                     :theme="$service['theme']"
                 />
             @endforeach

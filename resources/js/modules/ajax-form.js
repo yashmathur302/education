@@ -30,6 +30,15 @@ async function submitForm(form) {
     const button = form.querySelector('[type="submit"]');
 
     clearAllErrors(form);
+
+    // Every field is mandatory: stop here, before anything is sent, if one is blank.
+    const blankFieldErrors = findBlankRequiredFields(form);
+
+    if (Object.keys(blankFieldErrors).length > 0) {
+        showFieldErrors(form, blankFieldErrors);
+        return;
+    }
+
     setSending(button, true);
 
     try {
@@ -61,6 +70,25 @@ async function submitForm(form) {
     }
 
     setSending(button, false);
+}
+
+/**
+ * Returns { fieldName: [message] } for each required field that is empty or
+ * only spaces, worded like the server's own messages.
+ */
+function findBlankRequiredFields(form) {
+    const errors = {};
+
+    form.querySelectorAll('[required]').forEach((field) => {
+        if (field.value.trim() !== '') {
+            return;
+        }
+
+        const label = form.querySelector(`label[for="${CSS.escape(field.id)}"]`)?.textContent.trim() || 'this';
+        errors[field.name] = [`The ${label.toLowerCase()} field is required.`];
+    });
+
+    return errors;
 }
 
 function showFieldErrors(form, errors) {

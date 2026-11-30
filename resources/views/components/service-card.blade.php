@@ -50,7 +50,7 @@
     <a
         href="{{ $href }}"
         class="group/arrow absolute bottom-0 left-1/2 flex size-12 -translate-x-1/2 translate-y-1/2 items-center justify-center rounded-full text-white ring-[6px] ring-white transition-colors {{ $colors['button'] }}"
-        aria-label="Find {{ strtolower($title) }}"
+        aria-label="Read more about {{ strtolower($title) }}"
     >
         <svg class="size-6 motion-safe:group-hover/arrow:animate-[arrow-nudge_0.6s_ease-in-out_infinite]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6" />

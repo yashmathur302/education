@@ -40,8 +40,7 @@ return [
         'recipient' => env('TUTOR_REQUEST_RECIPIENT') ?: env('CONTACT_FORM_RECIPIENT', env('MAIL_FROM_ADDRESS')),
     ],
 
-    // Placeholder email: replace with the real one before launch.
-    'email' => 'info@example.com',
+    'email' => 'rgoel1925@gmail.com',
 
     'address' => [
         'lines' => ['Ghalib Apartment, Gate No. 1', 'Pitampura, Delhi 110034'],
@@ -51,11 +50,9 @@ return [
         'map_query' => env('GOOGLE_MAP_QUERY') ?: 'Ghalib Apartment, Pitam Pura, Delhi',
     ],
 
-    // Placeholder profile links: replace '#' with the real profile URLs.
+    // Social profiles shown as icons in the footer.
     'social' => [
-        ['icon' => 'facebook', 'label' => 'Facebook', 'url' => '#'],
-        ['icon' => 'youtube', 'label' => 'YouTube', 'url' => '#'],
-        ['icon' => 'instagram', 'label' => 'Instagram', 'url' => '#'],
+        ['icon' => 'instagram', 'label' => 'Instagram', 'url' => 'https://www.instagram.com/gyandoorstep?utm_source=qr&hvrq=MXgzeTFzNWc0Ynpseg%3D%3D'],
     ],
 
     'footer' => [

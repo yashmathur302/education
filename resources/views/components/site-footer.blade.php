@@ -21,7 +21,7 @@
                 class="col-span-2 justify-self-start lg:order-3 lg:col-span-1 lg:justify-self-center"
                 aria-label="{{ config('site.name') }} home"
             >
-                <x-logo class="h-20 lg:h-24" loading="lazy" />
+                <x-logo class="h-24 lg:h-28" loading="lazy" />
             </a>
 
             @foreach ($footer['link_columns'] as $column)
@@ -73,7 +73,7 @@
 
     <div class="bg-sand lg:mt-auto lg:bg-transparent">
         <div class="mx-auto flex max-w-[1440px] flex-col gap-4 border-t border-ink/10 py-6 pr-20 pl-4 text-sm text-ink/80 sm:pr-24 sm:pl-6 lg:flex-row lg:items-center lg:justify-between lg:border-0 lg:pr-28 lg:pl-12 lg:pb-8">
-            <p>&copy; {{ now()->year }} {{ config('site.name') }}. All rights reserved.</p>
+            <p class="text-left">&copy; {{ now()->year }} {{ config('site.name') }}. All rights reserved.</p>
 
             <ul class="flex flex-wrap gap-x-5 gap-y-2">
                 @foreach ($footer['bottom_links'] as $link)

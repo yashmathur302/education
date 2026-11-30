@@ -1,7 +1,7 @@
 <x-layouts.app>
     <x-page-hero
         title="About Us"
-        subtitle="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore."
+        subtitle="Making Quality Education Accessible, Personalised and Convenient"
     />
 
     <x-home.about variant="page" />

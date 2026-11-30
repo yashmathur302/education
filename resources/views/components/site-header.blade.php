@@ -5,14 +5,14 @@
 
 <header class="relative z-30 overflow-x-clip bg-white">
     {{-- On large screens a three-column grid keeps the menu centred between the logo and the actions. --}}
-    <div class="mx-auto flex h-16 max-w-[1440px] items-center justify-between px-4 sm:px-6 lg:grid lg:h-[78px] lg:grid-cols-[1fr_auto_1fr] lg:gap-8 lg:px-6">
+    <div class="mx-auto flex h-[76px] max-w-[1440px] items-center justify-between px-4 sm:px-6 lg:grid lg:h-[98px] lg:grid-cols-[1fr_auto_1fr] lg:gap-8 lg:px-6">
         <a href="{{ route('home') }}" class="shrink-0 lg:justify-self-start" aria-label="{{ config('site.name') }} home">
-            <x-logo class="h-14 lg:h-[72px]" fetchpriority="high" />
+            <x-logo class="h-[68px] lg:h-[92px]" fetchpriority="high" />
         </a>
 
         <div
             id="site-menu"
-            class="absolute inset-x-0 top-full z-40 hidden h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain border-t border-slate-100 bg-white px-4 pb-8 sm:px-6 lg:contents"
+            class="absolute inset-x-0 top-full z-40 hidden h-[calc(100dvh-76px)] overflow-y-auto overscroll-contain border-t border-slate-100 bg-white px-4 pb-8 sm:px-6 lg:contents"
             data-menu
         >
             <nav aria-label="Primary">

@@ -20,7 +20,7 @@
                 {{-- The label comes first in the HTML (as <dl> requires) but shows under the number. --}}
                 <div data-animate="fade-up" data-animate-delay="{{ $loop->index * 150 }}" class="flex flex-col items-center text-center lg:items-start lg:text-left">
                     <dt class="mt-2 text-base font-bold tracking-wide text-ink uppercase sm:text-lg">{{ $counter['label'] }}</dt>
-                    <dd class="order-first font-display text-6xl leading-none font-extrabold text-brand sm:text-7xl md:text-6xl lg:text-[5.5rem]">
+                    <dd class="order-first font-display text-5xl leading-none font-extrabold text-brand sm:text-[3.25rem] lg:text-6xl">
                         <span class="sr-only">{{ $counter['value'] . $counter['suffix'] }}</span>
                         <span aria-hidden="true"><span data-counter-target="{{ $counter['value'] }}">{{ $counter['value'] }}</span>{{ $counter['suffix'] }}</span>
                     </dd>
