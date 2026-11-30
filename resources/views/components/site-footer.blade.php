@@ -15,59 +15,72 @@
     <x-illustrations.round-tree data-animate="rotate-in-right" data-animate-delay="300" class="absolute top-[50px] left-[82%] w-[36px] text-ink lg:top-[85px] lg:left-[80%] lg:w-[58px]" />
 
     <div class="bg-sand lg:bg-transparent">
-        {{-- Wide screens: one row whose columns fit their content, so the logo keeps its shape and the address stays on two lines. --}}
-        <div class="mx-auto grid max-w-[1440px] grid-cols-2 gap-x-6 gap-y-8 px-4 pt-4 pb-10 sm:px-6 lg:grid-cols-[repeat(5,auto)] lg:items-center lg:justify-between lg:gap-x-4 lg:gap-y-0 lg:pr-24 lg:pl-8 lg:py-0 xl:gap-x-6 xl:pr-28 xl:pl-12">
+        {{--
+            Wide screens: links on the left, logo in the exact centre, contact details on the right.
+            The two side columns share the leftover width equally, so the logo stays centred at every width.
+            Phones: the wrappers use display: contents, so their items join the two-column grid as before.
+        --}}
+        <div class="mx-auto grid max-w-[1440px] grid-cols-2 gap-x-6 gap-y-8 px-4 pt-4 pb-10 sm:px-6 lg:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] lg:items-center lg:gap-x-6 lg:gap-y-0 lg:px-12 lg:py-0 xl:gap-x-10">
             <a
                 href="{{ route('home') }}"
-                class="col-span-2 justify-self-start lg:order-3 lg:col-span-1 lg:justify-self-center"
+                class="col-span-2 justify-self-start lg:order-2 lg:col-span-1 lg:justify-self-center"
                 aria-label="{{ config('site.name') }} home"
             >
                 <x-logo class="h-24 lg:h-20 xl:h-28" loading="lazy" />
             </a>
 
-            @foreach ($footer['link_columns'] as $column)
-                <ul class="space-y-2 {{ $loop->first ? 'lg:order-1' : 'lg:order-2' }}">
-                    @foreach ($column as $link)
-                        <li><a href="{{ route($link['route']) }}" class="{{ $linkClasses }}">{{ $link['label'] }}</a></li>
-                    @endforeach
-                </ul>
-            @endforeach
-
-            <address class="col-span-2 space-y-3 text-base font-medium text-ink not-italic lg:order-4 lg:col-span-1">
-                <p class="flex items-start gap-3">
-                    <x-icons.map-pin class="mt-0.5 size-5 shrink-0 text-brand" />
-                    <span>
-                        @foreach ($address['lines'] as $line)
-                            <span class="block lg:whitespace-nowrap">{{ $line }}</span>
+            <div class="contents lg:order-1 lg:flex lg:gap-x-12 xl:gap-x-20">
+                @foreach ($footer['link_columns'] as $column)
+                    <ul class="space-y-2">
+                        @foreach ($column as $link)
+                            <li><a href="{{ route($link['route']) }}" class="{{ $linkClasses }}">{{ $link['label'] }}</a></li>
                         @endforeach
-                    </span>
-                </p>
-                <p>
-                    <a href="tel:{{ $phone['dial'] }}" class="flex items-center gap-3 hover:text-brand">
-                        <x-icons.phone class="size-5 shrink-0 text-brand" />
-                        {{ $phone['display'] }}
-                    </a>
-                </p>
-                <p>
-                    <a href="mailto:{{ $email }}" class="flex items-center gap-3 hover:text-brand">
-                        <x-icons.mail class="size-5 shrink-0 text-brand" />
-                        {{ $email }}
-                    </a>
-                </p>
-            </address>
+                    </ul>
+                @endforeach
+            </div>
 
-            <div class="col-span-2 flex flex-col items-start gap-8 lg:order-5 lg:col-span-1 lg:items-end lg:gap-12">
-                <x-button :href="route($cta['route'])" size="lg">{{ $cta['label'] }}</x-button>
+            {{--
+                Contact details with the button and Instagram underneath, pushed to the right edge.
+                Stacked rather than side by side so they fit beside the centred logo on laptop screens;
+                the right padding keeps them clear of the floating WhatsApp and back-to-top buttons.
+            --}}
+            <div class="contents lg:order-3 lg:flex lg:flex-col lg:items-start lg:gap-5 lg:justify-self-end lg:pr-12 xl:pr-14">
+                <address class="col-span-2 space-y-3 text-base font-medium text-ink not-italic">
+                    <p class="flex items-start gap-3">
+                        <x-icons.map-pin class="mt-0.5 size-5 shrink-0 text-brand" />
+                        <span>
+                            @foreach ($address['lines'] as $line)
+                                <span class="block lg:whitespace-nowrap">{{ $line }}</span>
+                            @endforeach
+                        </span>
+                    </p>
+                    <p>
+                        <a href="tel:{{ $phone['dial'] }}" class="flex items-center gap-3 hover:text-brand">
+                            <x-icons.phone class="size-5 shrink-0 text-brand" />
+                            {{ $phone['display'] }}
+                        </a>
+                    </p>
+                    <p>
+                        <a href="mailto:{{ $email }}" class="flex items-center gap-3 hover:text-brand">
+                            <x-icons.mail class="size-5 shrink-0 text-brand" />
+                            {{ $email }}
+                        </a>
+                    </p>
+                </address>
 
-                <ul class="flex items-center gap-7">
-                    @foreach (config('site.social') as $profile)
-                        <li>
-                            <a href="{{ $profile['url'] }}" target="_blank" rel="noopener" class="block text-ink hover:text-brand motion-safe:hover:animate-[pop_0.3s_ease-out]" aria-label="{{ $profile['label'] }}">
-                                <x-dynamic-component :component="'icons.' . $profile['icon']" class="size-6" />
-                            </a>
-                        </li>
-                    @endforeach
-                </ul>
+                <div class="col-span-2 flex flex-col items-start gap-8 lg:flex-row lg:items-center lg:gap-7">
+                    <x-button :href="route($cta['route'])" size="lg">{{ $cta['label'] }}</x-button>
+
+                    <ul class="flex items-center gap-7">
+                        @foreach (config('site.social') as $profile)
+                            <li>
+                                <a href="{{ $profile['url'] }}" target="_blank" rel="noopener" class="block text-ink hover:text-brand motion-safe:hover:animate-[pop_0.3s_ease-out]" aria-label="{{ $profile['label'] }}">
+                                    <x-dynamic-component :component="'icons.' . $profile['icon']" class="size-6" />
+                                </a>
+                            </li>
+                        @endforeach
+                    </ul>
+                </div>
             </div>
         </div>
     </div>
