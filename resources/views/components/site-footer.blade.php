@@ -16,7 +16,7 @@
 
     <div class="bg-sand lg:bg-transparent">
         {{-- Wide screens: one row whose columns fit their content, so the logo keeps its shape and the address stays on two lines. --}}
-        <div class="mx-auto grid max-w-[1440px] grid-cols-2 gap-x-6 gap-y-8 px-4 pt-4 pb-10 sm:px-6 lg:grid-cols-[repeat(5,auto)] lg:items-center lg:justify-between lg:gap-y-0 lg:pr-28 lg:pl-8 lg:py-0 xl:pl-12">
+        <div class="mx-auto grid max-w-[1440px] grid-cols-2 gap-x-6 gap-y-8 px-4 pt-4 pb-10 sm:px-6 lg:grid-cols-[repeat(5,auto)] lg:items-center lg:justify-between lg:gap-x-4 lg:gap-y-0 lg:pr-24 lg:pl-8 lg:py-0 xl:gap-x-6 xl:pr-28 xl:pl-12">
             <a
                 href="{{ route('home') }}"
                 class="col-span-2 justify-self-start lg:order-3 lg:col-span-1 lg:justify-self-center"

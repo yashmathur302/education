@@ -1,14 +1,12 @@
 {{--
     Image inside a television-shaped frame with antennas and legs. src is a
     path inside public/ (a .webp copy next to it is used when present).
-    Pass video-url to turn the play icon into a link to the video.
 --}}
 @props([
     'src',
     'alt' => '',
     'width' => 1280,
     'height' => 720,
-    'videoUrl' => null,
 ])
 
 {{-- Top padding = 42% width x (138 / 264) viewBox ratio, so the antennas sit exactly on the frame. --}}
@@ -39,21 +37,6 @@
                 decoding="async"
                 class="aspect-video w-full object-cover"
             />
-
-            @php
-                $playClasses = 'absolute top-1/2 left-1/2 flex size-16 -translate-x-1/2 -translate-y-1/2 items-center '
-                    . 'justify-center rounded-full border-4 border-white/90 text-white/90 sm:size-24';
-            @endphp
-
-            @if ($videoUrl)
-                <a href="{{ $videoUrl }}" target="_blank" rel="noopener" class="{{ $playClasses }} transition-transform hover:scale-105" aria-label="Play video">
-                    <x-icons.play class="ml-1 size-7 sm:size-10" />
-                </a>
-            @else
-                <span class="{{ $playClasses }}" aria-hidden="true">
-                    <x-icons.play class="ml-1 size-7 sm:size-10" />
-                </span>
-            @endif
         </div>
     </div>
 

@@ -23,7 +23,10 @@ class HomeCountersTest extends TestCase
             $response
                 ->assertSee('data-counter-target="' . $counter['value'] . '"', false)
                 ->assertSee($counter['label'])
-                ->assertSee('<span class="sr-only">' . $counter['value'] . $counter['suffix'] . '</span>', false);
+                ->assertSee('<span class="sr-only">' . number_format($counter['value']) . $counter['suffix'] . '</span>', false);
         }
+
+        // Large numbers get a thousands separator, as the counting animation shows them.
+        $response->assertSee('<span class="sr-only">6,000+</span>', false);
     }
 }

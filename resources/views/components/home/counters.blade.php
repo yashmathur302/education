@@ -21,8 +21,8 @@
                 <div data-animate="fade-up" data-animate-delay="{{ $loop->index * 150 }}" class="flex flex-col items-center text-center lg:items-start lg:text-left">
                     <dt class="mt-2 text-base font-bold tracking-wide text-ink uppercase sm:text-lg">{{ $counter['label'] }}</dt>
                     <dd class="order-first font-display text-5xl leading-none font-extrabold text-brand sm:text-[3.25rem] lg:text-6xl">
-                        <span class="sr-only">{{ $counter['value'] . $counter['suffix'] }}</span>
-                        <span aria-hidden="true"><span data-counter-target="{{ $counter['value'] }}">{{ $counter['value'] }}</span>{{ $counter['suffix'] }}</span>
+                        <span class="sr-only">{{ number_format($counter['value']) . $counter['suffix'] }}</span>
+                        <span aria-hidden="true"><span data-counter-target="{{ $counter['value'] }}">{{ number_format($counter['value']) }}</span>{{ $counter['suffix'] }}</span>
                     </dd>
                     <dd class="mt-1 max-w-[15rem] text-sm leading-relaxed text-ink/70">{{ $counter['description'] }}</dd>
                 </div>

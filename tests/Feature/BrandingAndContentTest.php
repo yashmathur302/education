@@ -44,7 +44,8 @@ class BrandingAndContentTest extends TestCase
     {
         $this->get(route('home'))
             ->assertSee('Celebrating milestones and success stories in education')
-            ->assertSee('data-counter-target="500"', false)
+            ->assertSee('data-counter-target="1000"', false)
+            ->assertSee('data-counter-target="6000"', false)
             ->assertSee('<span class="sr-only">98%</span>', false)
             ->assertSee('Guaranteed Results')
             ->assertSee('Get a replacement tutor at no additional cost');

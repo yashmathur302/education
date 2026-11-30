@@ -36,9 +36,9 @@ return [
     | Homepage "Our Achievements" counters. "suffix" is optional (e.g. '+' or '%').
     */
     'counters' => [
-        ['value' => 500, 'suffix' => '+', 'label' => 'Students', 'description' => 'Successfully guided students to academic excellence'],
+        ['value' => 1000, 'suffix' => '+', 'label' => 'Students', 'description' => 'Successfully guided students to academic excellence'],
         ['value' => 98, 'suffix' => '%', 'label' => 'Success Rate', 'description' => 'Students showing significant improvement'],
-        ['value' => 50, 'suffix' => '+', 'label' => 'Expert Tutors', 'description' => 'Qualified and experienced educators'],
+        ['value' => 6000, 'suffix' => '+', 'label' => 'Expert Tutors', 'description' => 'Qualified and experienced educators'],
         ['value' => 5, 'suffix' => '+', 'label' => 'Years', 'description' => 'Of dedicated service in education'],
     ],
 
