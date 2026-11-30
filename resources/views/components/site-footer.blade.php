@@ -7,7 +7,7 @@
     $linkClasses = 'text-base font-medium text-ink hover:text-brand';
 @endphp
 
-<footer class="relative isolate flex flex-col pt-36 lg:h-[520px] lg:pt-[270px]">
+<footer class="relative isolate flex flex-col pt-36 lg:h-[520px] lg:pt-[220px]">
     <x-footer.landscape />
 
     <x-illustrations.pine-tree data-animate="rotate-in-left" data-animate-delay="300" class="absolute top-[49px] left-[8%] w-[34px] text-ink lg:top-[90px] lg:left-[6%] lg:w-[60px]" />
@@ -44,7 +44,7 @@
                 Stacked rather than side by side so they fit beside the centred logo on laptop screens;
                 the right padding keeps them clear of the floating WhatsApp and back-to-top buttons.
             --}}
-            <div class="contents lg:order-3 lg:flex lg:flex-col lg:items-start lg:gap-5 lg:justify-self-end lg:pr-12 xl:pr-14">
+            <div class="contents lg:order-3 lg:flex lg:flex-col lg:items-start lg:gap-7 lg:justify-self-end lg:pr-12 xl:pr-14">
                 <address class="col-span-2 space-y-3 text-base font-medium text-ink not-italic">
                     <p class="flex items-start gap-3">
                         <x-icons.map-pin class="mt-0.5 size-5 shrink-0 text-brand" />
