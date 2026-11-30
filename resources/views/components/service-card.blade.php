@@ -1,5 +1,6 @@
 {{--
-    Pastel service card with a soft, hand-drawn outline, a rounded image,
+    Pastel service card with a soft, hand-drawn outline, a rounded image
+    (image: a path inside public/; a .webp copy next to it is used when present),
     and a round arrow button resting on the bottom edge.
 --}}
 @props([
@@ -35,15 +36,16 @@
 
     <h3 class="text-2xl font-bold sm:text-3xl {{ $colors['accent'] }}">{{ $title }}</h3>
 
-    <img
-        src="{{ $image }}"
-        alt="{{ $imageAlt }}"
-        width="960"
-        height="540"
+    <x-picture
+        :src="$image"
+        :alt="$imageAlt"
+        picture-class="mt-5 w-full max-w-[320px]"
+        width="1260"
+        height="687"
         loading="lazy"
         decoding="async"
-        class="mt-5 aspect-video w-full max-w-[320px] rounded-[30px_22px_30px_24px/24px_30px_22px_30px] object-cover motion-safe:group-hover:animate-[wobble-x_0.8s_ease-in-out]"
-    >
+        class="aspect-video w-full rounded-[30px_22px_30px_24px/24px_30px_22px_30px] object-cover motion-safe:group-hover:animate-[wobble-x_0.8s_ease-in-out]"
+    />
 
     <p class="mt-5 max-w-md text-sm leading-relaxed text-ink sm:text-base">{{ $description }}</p>
 

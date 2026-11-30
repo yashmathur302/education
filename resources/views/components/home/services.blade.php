@@ -13,7 +13,7 @@
                     :data-animate-delay="$loop->index * 200"
                     :title="$service['title']"
                     :description="$service['description']"
-                    :image="asset($service['image'])"
+                    :image="$service['image']"
                     :image-alt="$service['image_alt']"
                     :href="route('services')"
                     :theme="$service['theme']"

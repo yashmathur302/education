@@ -6,8 +6,8 @@
 |--------------------------------------------------------------------------
 |
 | Services are used by the homepage Services cards and by the Services page
-| (title, description, image, card colour). Images live in public/images/home;
-| replace the placeholder SVGs with real photos (WebP, about 1260x670).
+| (title, description, image, card colour). Images live in public/images/home
+| (JPG about 1260px wide, plus a .webp copy with the same name).
 |
 */
 
@@ -18,16 +18,16 @@ return [
             'slug' => 'online-tutor',
             'title' => 'Online Tuition Classes',
             'description' => 'Experience convenient and engaging learning from the comfort of your home. Our online classes offer interactive live sessions, screen sharing, digital whiteboards, and real-time discussions with experienced tutors to make learning effective and enjoyable.',
-            'image' => 'images/home/service-online.svg',
-            'image_alt' => 'Student attending a live online class',
+            'image' => 'images/home/service-online.jpg',
+            'image_alt' => 'A smiling student in a live online class with her tutor on a laptop',
             'theme' => 'blush',
         ],
         [
             'slug' => 'offline-tutor',
             'title' => 'Offline Home Tuition',
             'description' => "Get personalized, face-to-face learning with experienced tutors who visit your home. Our one-on-one home tuition sessions provide individual attention, focused guidance, and a comfortable learning environment tailored to your child's academic needs.",
-            'image' => 'images/home/service-offline.svg',
-            'image_alt' => 'Tutor teaching a student at home',
+            'image' => 'images/home/service-offline.jpg',
+            'image_alt' => 'A home tutor helping a student with her studies at the dining table',
             'theme' => 'mist',
         ],
     ],

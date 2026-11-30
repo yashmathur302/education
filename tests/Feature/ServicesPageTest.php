@@ -43,4 +43,22 @@ class ServicesPageTest extends TestCase
             $response->assertSee($service['title'])->assertSee($service['description']);
         }
     }
+
+    public function test_services_use_the_real_photos_on_home_and_services_pages(): void
+    {
+        $home = $this->get(route('home'));
+        $services = $this->get(route('services'));
+
+        foreach (config('tutoring.services') as $service) {
+            $this->assertFileExists(public_path($service['image']));
+
+            $webp = '<source srcset="' . asset(str_replace('.jpg', '.webp', $service['image'])) . '" type="image/webp">';
+
+            foreach ([$home, $services] as $response) {
+                $response
+                    ->assertSee($webp, false)
+                    ->assertSee('alt="' . e($service['image_alt']) . '"', false);
+            }
+        }
+    }
 }
