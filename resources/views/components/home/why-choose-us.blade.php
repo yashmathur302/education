@@ -55,7 +55,7 @@
         <h2
             id="why-choose-us-heading"
             data-animate="fade-in"
-            class="text-center font-display text-4xl leading-tight font-extrabold text-ink sm:text-5xl lg:text-[4.25rem]"
+            class="text-center text-4xl leading-tight font-extrabold text-ink sm:text-5xl lg:text-[4.25rem]"
         >
             Why Choose <x-squiggle>GyanDoorStep?</x-squiggle>
         </h2>

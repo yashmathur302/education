@@ -14,7 +14,7 @@
             />
 
             <div data-animate="fade-up" data-animate-delay="150">
-                <h2 id="contact-form-heading" class="font-display text-3xl font-extrabold text-ink sm:text-4xl">
+                <h2 id="contact-form-heading" class="text-3xl font-extrabold text-ink sm:text-4xl">
                     Send Us a Message
                 </h2>
 

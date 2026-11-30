@@ -7,7 +7,7 @@
 
 <section class="py-12 sm:py-16 lg:py-20" aria-labelledby="achievements-heading">
     <div class="mx-auto max-w-[1200px] px-4 sm:px-6">
-        <h2 id="achievements-heading" data-animate="fade-in" class="text-center font-display text-4xl font-extrabold text-ink sm:text-5xl lg:text-[3.5rem]">
+        <h2 id="achievements-heading" data-animate="fade-in" class="text-center text-[2.125rem] font-extrabold text-ink sm:text-5xl lg:text-[3.5rem]">
             Our <x-squiggle>Achievements</x-squiggle>
         </h2>
 
@@ -20,7 +20,7 @@
                 {{-- The label comes first in the HTML (as <dl> requires) but shows under the number. --}}
                 <div data-animate="fade-up" data-animate-delay="{{ $loop->index * 150 }}" class="flex flex-col items-center text-center lg:items-start lg:text-left">
                     <dt class="mt-2 text-base font-bold tracking-wide text-ink uppercase sm:text-lg">{{ $counter['label'] }}</dt>
-                    <dd class="order-first font-display text-5xl leading-none font-extrabold text-brand sm:text-[3.25rem] lg:text-6xl">
+                    <dd class="order-first text-5xl leading-none font-extrabold text-brand sm:text-[3.25rem] lg:text-6xl">
                         <span class="sr-only">{{ number_format($counter['value']) . $counter['suffix'] }}</span>
                         <span aria-hidden="true"><span data-counter-target="{{ $counter['value'] }}">{{ number_format($counter['value']) }}</span>{{ $counter['suffix'] }}</span>
                     </dd>

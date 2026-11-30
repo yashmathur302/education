@@ -15,7 +15,7 @@
 
     <div class="mx-auto flex min-h-[460px] max-w-[1440px] items-center px-4 pt-16 pb-14 sm:min-h-[500px] sm:px-6 lg:min-h-[534px] lg:px-6 lg:pt-20">
         <div class="max-w-xl">
-            <h1 data-animate="zoom-in-down" class="font-display text-[2.25rem] leading-[1.15] font-extrabold text-ink sm:text-5xl xl:text-[3.5rem]">
+            <h1 data-animate="zoom-in-down" class="text-[2.25rem] leading-[1.15] font-extrabold text-ink sm:text-5xl xl:text-[3.5rem]">
                 Find the Right Tutor for Your Child
             </h1>
 

@@ -31,16 +31,16 @@
     "file": "assets/lexend-latin-700-normal-DqO8md6r.woff2",
     "src": "node_modules/@fontsource/lexend/files/lexend-latin-700-normal.woff2"
   },
-  "node_modules/@fontsource/sniglet/files/sniglet-latin-800-normal.woff": {
-    "file": "assets/sniglet-latin-800-normal-g3yqKLdc.woff",
-    "src": "node_modules/@fontsource/sniglet/files/sniglet-latin-800-normal.woff"
+  "node_modules/@fontsource/lexend/files/lexend-latin-800-normal.woff": {
+    "file": "assets/lexend-latin-800-normal-BcJVUnx_.woff",
+    "src": "node_modules/@fontsource/lexend/files/lexend-latin-800-normal.woff"
   },
-  "node_modules/@fontsource/sniglet/files/sniglet-latin-800-normal.woff2": {
-    "file": "assets/sniglet-latin-800-normal-Db1o7iA-.woff2",
-    "src": "node_modules/@fontsource/sniglet/files/sniglet-latin-800-normal.woff2"
+  "node_modules/@fontsource/lexend/files/lexend-latin-800-normal.woff2": {
+    "file": "assets/lexend-latin-800-normal-sVzxf3WX.woff2",
+    "src": "node_modules/@fontsource/lexend/files/lexend-latin-800-normal.woff2"
   },
   "resources/css/app.css": {
-    "file": "assets/app-GqkQwRof.css",
+    "file": "assets/app-DH-IXRa9.css",
     "src": "resources/css/app.css",
     "isEntry": true,
     "name": "app",

@@ -16,7 +16,7 @@
         'outline' => 'border-brand bg-transparent text-brand hover:bg-brand hover:text-white',
     ];
 
-    $classes = 'inline-flex items-center justify-center rounded border font-display font-extrabold tracking-wide '
+    $classes = 'inline-flex items-center justify-center rounded border font-extrabold tracking-wide '
         . 'transition duration-200 motion-safe:hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand '
         . $sizeClasses[$size] . ' ' . $variantClasses[$variant];
 @endphp

@@ -9,7 +9,7 @@
     <div class="scalloped-edge pointer-events-none absolute inset-x-0 top-0" aria-hidden="true"></div>
 
     <div class="mx-auto max-w-[1440px] px-4 pt-20 pb-24 sm:px-6 lg:px-16 lg:pt-24 lg:pb-28">
-        <h2 id="testimonials-heading" data-animate="fade-in" class="text-center font-display text-5xl font-extrabold text-ink sm:text-6xl lg:text-[4rem]">
+        <h2 id="testimonials-heading" data-animate="fade-in" class="text-center text-5xl font-extrabold text-ink sm:text-6xl lg:text-[4rem]">
             <x-squiggle>Testimonials</x-squiggle>
         </h2>
 
@@ -25,7 +25,7 @@
                         <path d="M3 44h42" />
                     </svg>
 
-                    <h3 class="font-display text-3xl leading-tight font-extrabold text-balance text-ink sm:text-4xl">
+                    <h3 class="text-3xl leading-tight font-extrabold text-balance text-ink sm:text-4xl">
                         What Our Clients Say
                     </h3>
                 </div>

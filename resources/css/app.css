@@ -2,7 +2,7 @@
 @import '@fontsource/lexend/latin-500.css';
 @import '@fontsource/lexend/latin-600.css';
 @import '@fontsource/lexend/latin-700.css';
-@import '@fontsource/sniglet/latin-800.css';
+@import '@fontsource/lexend/latin-800.css';
 @import 'tailwindcss';
 
 @source '../**/*.blade.php';
@@ -10,7 +10,6 @@
 
 @theme {
     --font-sans: 'Lexend', ui-sans-serif, system-ui, sans-serif;
-    --font-display: 'Sniglet', 'Lexend', ui-sans-serif, sans-serif;
 
     --color-ink: #12343c;
     --color-teal: #1f5d68;
@@ -101,7 +100,7 @@
         }
 
         & > p:first-child::first-letter {
-            @apply float-left mt-1 mr-3 font-display text-7xl leading-[0.8] font-extrabold text-ink;
+            @apply float-left mt-1 mr-3 text-7xl leading-[0.8] font-extrabold text-ink;
         }
 
         & > h2 {
@@ -146,7 +145,7 @@
             @apply relative my-10 rounded-2xl bg-sand px-8 pt-14 pb-8 text-lg text-ink italic sm:px-12;
 
             &::before {
-                @apply absolute top-4 left-8 font-display text-6xl leading-none text-ink not-italic sm:left-12;
+                @apply absolute top-4 left-8 text-6xl leading-none text-ink not-italic sm:left-12;
                 content: '\201C';
             }
         }

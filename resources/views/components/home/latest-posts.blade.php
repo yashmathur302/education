@@ -5,7 +5,7 @@
     <x-illustrations.lollipop-tree class="pointer-events-none absolute right-[6%] bottom-0 hidden w-[90px] lg:block" />
 
     <div class="relative mx-auto max-w-[1280px] px-4 pt-20 pb-24 sm:px-6 lg:pt-24 lg:pb-28">
-        <h2 id="blogs-heading" data-animate="fade-in" class="text-center font-display text-5xl font-extrabold text-ink sm:text-6xl lg:text-[4rem]">
+        <h2 id="blogs-heading" data-animate="fade-in" class="text-center text-5xl font-extrabold text-ink sm:text-6xl lg:text-[4rem]">
             <x-squiggle>Blogs</x-squiggle>
         </h2>
 

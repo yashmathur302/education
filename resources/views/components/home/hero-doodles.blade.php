@@ -34,7 +34,7 @@
     <div class="absolute right-[34%] bottom-[22%] hidden w-12 lg:block" data-parallax="0.3">
         <svg class="doodle doodle--slow doodle--offset w-full" viewBox="0 0 48 48">
             <rect x="4" y="4" width="40" height="40" rx="8" fill="#d5e5ea" stroke="#12343c" stroke-width="2.5" />
-            <text x="24" y="33" text-anchor="middle" font-family="Sniglet, sans-serif" font-weight="800" font-size="24" fill="#e5522a">A</text>
+            <text x="24" y="33" text-anchor="middle" font-family="Lexend, sans-serif" font-weight="800" font-size="24" fill="#e5522a">A</text>
         </svg>
     </div>
 </div>

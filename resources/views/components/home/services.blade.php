@@ -2,7 +2,7 @@
 
 <section class="py-14 sm:py-16 lg:py-20" aria-labelledby="services-heading">
     <div class="mx-auto max-w-[1440px] px-4 sm:px-6">
-        <h2 id="services-heading" data-animate="fade-in" class="text-center font-display text-5xl font-extrabold text-ink sm:text-6xl lg:text-[4rem]">
+        <h2 id="services-heading" data-animate="fade-in" class="text-center text-5xl font-extrabold text-ink sm:text-6xl lg:text-[4rem]">
             <x-squiggle>Services</x-squiggle>
         </h2>
 
