@@ -19,7 +19,7 @@
                 Find the Right Tutor for Your Child
             </h1>
 
-            <p data-animate="fade-up" data-animate-delay="400" class="mt-5 max-w-lg text-base leading-relaxed text-ink/80 sm:text-lg">
+            <p data-animate="fade-up" data-animate-delay="400" class="mt-5 max-w-lg text-start text-base leading-relaxed text-ink/80 sm:text-lg">
                 Qualified, verified tutors for every class, board and subject, matched to your child's learning needs.
             </p>
 

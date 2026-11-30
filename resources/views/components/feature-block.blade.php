@@ -35,7 +35,7 @@
         <h2 class="text-4xl leading-tight font-bold text-ink sm:text-5xl">{{ $item['title'] }}</h2>
 
         @foreach ($item['paragraphs'] ?? [$item['description']] as $paragraph)
-            <p class="mt-5 text-base leading-[1.65] text-ink/85 sm:text-lg">{{ $paragraph }}</p>
+            <p class="mt-5 text-start text-base leading-[1.65] text-ink/85 sm:text-lg">{{ $paragraph }}</p>
         @endforeach
     </div>
 </article>

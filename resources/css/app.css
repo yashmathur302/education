@@ -24,19 +24,34 @@
 }
 
 /*
- * Paragraphs are justified so both edges line up. Centred paragraphs keep
- * their text-center utility (utilities override this base layer).
- * Words are never split across lines: the browser only widens the spaces.
+ * Paragraph alignment. Words are never split across lines, so a justified
+ * line can only be filled by widening its spaces. That looks even when a
+ * line holds many words, but in narrow columns the spaces grow to 3-20
+ * times their normal size. So:
+ *
+ * - computers (1280px and wider): paragraphs are justified (both edges line up);
+ * - phones, tablets and small laptops: left-aligned, with normal spaces
+ *   (their columns are too narrow for even justified spacing);
+ * - narrow text blocks opt out with the text-start utility (banner
+ *   subtitles, the Services and Mission/Vision cards);
+ * - centred blocks (Why Choose Us points, service cards) centre each line.
+ *
+ * Utilities such as text-center or text-start override this base layer.
  */
 @layer base {
     p {
-        text-align: justify;
+        text-align: start;
         hyphens: manual;
     }
 
-    /* Inside centred blocks (such as service cards) the short last line stays centred. */
+    @media (width >= 80rem) {
+        p {
+            text-align: justify;
+        }
+    }
+
     .text-center p {
-        text-align-last: center;
+        text-align: center;
     }
 }
 

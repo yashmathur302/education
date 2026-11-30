@@ -13,7 +13,7 @@
             <h1 data-animate="fade-in" class="text-4xl leading-tight font-bold text-ink sm:text-5xl lg:text-[3.5rem]">{{ $title }}</h1>
 
             @if ($subtitle)
-                <p data-animate="fade-in" data-animate-delay="200" class="mt-4 text-base leading-relaxed text-ink/80 sm:text-lg">{{ $subtitle }}</p>
+                <p data-animate="fade-in" data-animate-delay="200" class="mt-4 text-start text-base leading-relaxed text-ink/80 sm:text-lg">{{ $subtitle }}</p>
             @endif
         </div>
     </div>
